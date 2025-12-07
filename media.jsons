@@ -1,0 +1,179 @@
+{
+    "medien": [
+        {
+            "name": "Madonna in a Fur Coat",
+            "kategorie": "Buch",
+            "autor": "Sabahattin Ali",
+            "erscheinungsdatum": "1943",
+            "summary": ""
+        },
+        {
+            "name": "The Devil Within",
+            "kategorie": "Buch",
+            "autor": "Sabahattin Ali",
+            "erscheinungsdatum": "1940",
+            "summary": ""
+        },
+        {
+            "name": "Notes from Underground",
+            "kategorie": "Buch",
+            "autor": "Fyodor Dostoevsky",
+            "erscheinungsdatum": "1864",
+            "summary": ""
+        },
+        {
+            "name": "Milk and honey",
+            "kategorie": "Buch",
+            "autor": "Rupi Kaur",
+            "erscheinungsdatum": "2014",
+            "summary": ""
+        },
+        {
+            "name": "Crime and Punishment",
+            "kategorie": "Buch",
+            "autor": "Fyodor Dostoevsky",
+            "erscheinungsdatum": "1866",
+            "summary": ""
+        },
+        {
+            "name": "White Nights",
+            "kategorie": "Buch",
+            "autor": "Fyodor Dostoevsky",
+            "erscheinungsdatum": "1848",
+            "summary": ""
+        },
+        {
+            "name": "Letters to Milena",
+            "kategorie": "Buch",
+            "autor": "Franz Kafka",
+            "erscheinungsdatum": "1952",
+            "summary": ""
+        },
+        {
+            "name": "The Metamorphosis",
+            "kategorie": "Buch",
+            "autor": "Franz Kafka",
+            "erscheinungsdatum": "1915",
+            "summary": ""
+        },
+        {
+            "name": "The First Man",
+            "kategorie": "Buch",
+            "autor": "Albert Camus",
+            "erscheinungsdatum": "1994",
+            "summary": ""
+        },
+        {
+            "name": "The Stranger",
+            "kategorie": "Buch",
+            "autor": "Albert Camus",
+            "erscheinungsdatum": "1942",
+            "summary": ""
+        },
+        {
+            "name": "On Truth and Lies in a Nonmoral Sense",
+            "kategorie": "Buch",
+            "autor": "Friedrich Nietzsche",
+            "erscheinungsdatum": "1896",
+            "summary": ""
+        },
+        {
+            "name": "Beyond Good and Evil",
+            "kategorie": "Buch",
+            "autor": "Friedrich Nietzsche",
+            "erscheinungsdatum": "1886",
+            "summary": ""
+        },
+        {
+            "name": "The Idiot",
+            "kategorie": "Buch",
+            "autor": "Fyodor Dostoevsky",
+            "erscheinungsdatum": "1869",
+            "summary": ""
+        },
+        {
+            "name": "No Longer Human",
+            "kategorie": "Buch",
+            "autor": "Osamu Dazai",
+            "erscheinungsdatum": "1948",
+            "summary": ""
+        },
+        {
+            "name": "Kokoro",
+            "kategorie": "Buch",
+            "autor": "Natsume Sōseki",
+            "erscheinungsdatum": "1914",
+            "summary": ""
+        },
+        {
+            "name": "I Am a Cat",
+            "kategorie": "Buch",
+            "autor": "Natsume Sōseki",
+            "erscheinungsdatum": "1906",
+            "summary": ""
+        },
+        {
+            "name": "Pachinko",
+            "kategorie": "Buch",
+            "autor": "Min Jin Lee",
+            "erscheinungsdatum": "2017",
+            "summary": ""
+        },
+        {
+            "name": "The Hole",
+            "kategorie": "Buch",
+            "autor": "Hye-young Pyun",
+            "erscheinungsdatum": "2020",
+            "summary": ""
+        },
+        {
+            "name": "I have the right to destroy myself",
+            "kategorie": "Buch",
+            "autor": "Kim Young-ha",
+            "erscheinungsdatum": "1996",
+            "summary": ""
+        },
+        {
+            "name": "Ali and Nino",
+            "kategorie": "Buch",
+            "autor": "Kurban Said",
+            "erscheinungsdatum": "1937",
+            "summary": ""
+        },
+        {
+            "name": "The Devil",
+            "kategorie": "Buch",
+            "autor": "Huseyn Javid",
+            "erscheinungsdatum": "1924",
+            "summary": ""
+        },
+        {
+            "name": "The Bell Jar",
+            "kategorie": "Buch",
+            "autor": "Sylvia Plath",
+            "erscheinungsdatum": "1963",
+            "summary": ""
+        },
+        {
+            "name": "Tulips",
+            "kategorie": "Buch",
+            "autor": "Sylvia Plath",
+            "erscheinungsdatum": "1965",
+            "summary": ""
+        },
+        {
+            "name": "A Room of One's Own",
+            "kategorie": "Buch",
+            "autor": "Virginia Woolf",
+            "erscheinungsdatum": "1929",
+            "summary": ""
+        },
+        {
+            "name": "Orlando: A Biography",
+            "kategorie": "Buch",
+            "autor": "Virginia Woolf",
+            "erscheinungsdatum": "1928",
+            "summary": ""
+        }
+    ]
+}
